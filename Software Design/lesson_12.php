@@ -53,3 +53,11 @@ function maximum(int $a, int $b): int
 {
     return $a >= $b ? $a : $b;
 }
+
+
+//Так как функции максимума и модуля уже доказаны
+//а maxAbs просто их переиспользует, то сдедовательно данная функция тоже корректна
+function maxAbs(int $a, int $b): int
+{
+    return maximum(absolute($a), absolute($b));
+}
